@@ -810,12 +810,66 @@ int main()
     // Day Method calls
     // Day4();
      //Day5();
-     Day6();
+     //Day6();
 
     // Day 7 Object made
     // Pattern to make an object is the same as making a variable
     // type/Class identifier
-    // Day7 review;
+     Day7 review;
+     
+     // Other thing to note in this language when we make an object using the default constructor we don't need ()
+     // other languages you will
+     
+
+     // Second Day 7 object - using the overloaded constructor
+     Day7 newDay("Pg1", 2025);
+
+     // call the methods our getters and setters
+
+     std::string name = review.GetClassName();
+
+     std::cout << "name: " << name << std::endl;
+
+     std::cout << review.GetClassName() << std::endl;
+
+
+     std::string newDayName = newDay.GetClassName();
+
+     std::cout << "newDayName: " << newDayName << std::endl;
+
+     std::cout << newDay.GetClassName() << std::endl;
+
+     Line();
+
+     review.SetClassName("Programming 2");
+     std::cout << review.GetClassName() << std::endl;
+
+     newDay.SetClassName("Pg2");
+     std::cout << newDay.GetClassName() << std::endl;
+
+     Line();
+
+     int year = review.GetYear();
+
+     std::cout << "year: " << year << std::endl;
+
+     std::cout << review.GetYear() << std::endl;
+
+     review.SetYear(2021);
+
+     std::cout << review.GetYear() << std::endl;
+
+     Line();
+
+     int newDayYear = newDay.GetYear();
+     std::cout << "newDayYear: " << newDayYear << std::endl;
+     std::cout << newDay.GetYear() << std::endl;
+
+     newDay.SetYear(1995);
+
+     std::cout << newDay.GetYear() << std::endl;
+
+     Line();
 
 }
 
