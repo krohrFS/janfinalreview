@@ -28,6 +28,10 @@
     }
 
 
+    Question: If there are errors in the final that cause devestating issues will that be fixed?
+    Answer: Yes to a point, I'll go through and fix the project as best I can to a point where I can grade the work
+    you have that does work.
+
 
 
 */
@@ -657,7 +661,7 @@ void Day6()
     // note that we must provide a size that is positive, whole, and greater than 0
     // We can then provide any number of values up to the size of the array
 
-    
+
 
     // outputting
     std::cout << "myLongArray[0]: " << myLongArray[0] << std::endl; // 2
@@ -670,22 +674,107 @@ void Day6()
 
     Line();
     // assigning
+    myShortArray[0] = 100;
+    myShortArray[1] = 200;
+    myShortArray[2] = 300;
 
+    std::cout << "myShortArray[0]: " << myShortArray[0] << std::endl; // 100
+    std::cout << "myShortArray[1]: " << myShortArray[1] << std::endl; // 200
+    std::cout << "myShortArray[2]: " << myShortArray[2] << std::endl; // 300
+
+    Line();
     // reassigning with a loop
+    for (int i = 0; i < 3; i++)
+    {
+        myShortArray[i] = i;
+    }
+
+    // [0] = 0
+    // [1] = 1
+    // [2] = 2
+
+    std::cout << "myShortArray[0]: " << myShortArray[0] << std::endl; // 1
+    std::cout << "myShortArray[1]: " << myShortArray[1] << std::endl; // 2
+    std::cout << "myShortArray[2]: " << myShortArray[2] << std::endl; // 3
 
     // vectors
+    std::vector<int> myIntVector;
+    std::vector<std::string> myStringVector(3);
+
+    std::vector<short>myShortVector = { 32,43,54 };
+
+    // Here we have three different assignments of vectors
+    // first is no size no values
+    // second is size no values
+    // third is no size but value
+
+    // Unlike the array a vector can't have it's size made and values provided on the same line
+
+    /*
+        Another key difference between arrays and vectors is that vectors have publically available methods
+        like size and push_back
+
+        among many others that we don't into in this course
+
+        And their use is pretty much the same as a array
+    */
+    Line();
+    // assign values 
+    // we can target the position because this vector has a size, if it didn't have size or values we wouldn't be able to
+    myStringVector[0] = "Hello";
+    myStringVector[1] = " ";
+    myStringVector[2] = "World";
 
     // outputting
+    std::cout << "myStringVector[0]: " << myStringVector[0] << std::endl;
+    std::cout << "myStringVector[1]: " << myStringVector[1] << std::endl;
+    std::cout << "myStringVector[2]: " << myStringVector[2] << std::endl;
 
-    // assigning 
+    Line();
 
     // etc etc
 
+    /*
+        resize is a method that will apply a new size to the collection
+            it is EXPLICITLY stated in the external material policy do not use this
+
+        size however is good to use it will just return the size of the collection
+            it is used to loop through the collection more often than not
+    */
+
+
+    for (int i = 0; i < myStringVector.size(); i++)
+    {
+        std::cout << "myStringVector[" << i << "]: " << myStringVector[i] << std::endl;
+    }
+
     // for each loop as well
+    // range based for loop
+    // for each value of type in typed collection
+    /*
+        for (int number : intCollection)
+        {
 
 
+        }
+    
+    */
 
+    Line();
 
+    for (short number : myShortArray)
+    {
+        std::cout << "number: " << number << std::endl;
+    }
+
+    Line();
+
+    for (short number : myShortVector)
+    {
+        std::cout << "number in vector: " << number << std::endl;
+    }
+
+    Line();
 
 
 
